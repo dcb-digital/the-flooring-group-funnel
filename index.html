@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Flooring Group | Funnel</title>
+  <style>
+    :root {
+      --bg: #f7f5ef;
+      --surface: #ffffff;
+      --text: #1e1e1b;
+      --muted: #5f645f;
+      --primary: #123c3a;
+      --accent: #f0b45a;
+      --radius: 18px;
+      --shadow: 0 18px 60px rgba(0,0,0,.08);
+      --heading-font: Georgia, serif;
+      --body-font: Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--body-font);
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, color-mix(in srgb, var(--accent) 16%, transparent), transparent 34%),
+        linear-gradient(180deg, #fff, var(--bg) 32%, #fff 100%);
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; font-weight: 700; }
+    .brand img { width: 48px; height: 48px; object-fit: contain; border-radius: 12px; background: #fff; padding: 6px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 22px; border-radius: 999px; background: var(--primary);
+      color: #fff; font-weight: 700; box-shadow: var(--shadow); transition: transform .25s ease, background .25s ease;
+    }
+    .btn:hover { transform: translateY(-2px); background: color-mix(in srgb, var(--primary) 86%, #000); }
+    .hero {
+      display: grid; grid-template-columns: 1.1fr .9fr; gap: 44px; align-items: center;
+      padding: 48px 0 72px;
+    }
+    .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 12px; color: var(--primary); font-weight: 700; }
+    h1, h2, h3 { font-family: var(--heading-font); line-height: .98; margin: 0 0 18px; }
+    h1 { font-size: clamp(44px, 7vw, 84px); }
+    h2 { font-size: clamp(30px, 4vw, 52px); }
+    p { line-height: 1.65; color: var(--muted); }
+    .hero-copy p { font-size: 18px; max-width: 62ch; }
+    .hero-media {
+      position: relative; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow);
+      min-height: 480px; background: color-mix(in srgb, var(--primary) 12%, white);
+    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+    .grid { display: grid; gap: 22px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .section { padding: 72px 0; }
+    .card {
+      background: rgba(255,255,255,.86); backdrop-filter: blur(8px); border-radius: var(--radius);
+      padding: 28px; box-shadow: var(--shadow); border: 1px solid rgba(0,0,0,.04);
+      transform: translateY(16px); opacity: 0; animation: rise .7s ease forwards;
+    }
+    .quote p { color: var(--text); font-size: 18px; }
+    .quote span { display: block; margin-top: 16px; color: var(--muted); font-size: 14px; }
+    .band { padding: 28px 0; background: color-mix(in srgb, var(--primary) 8%, white); border-top: 1px solid rgba(0,0,0,.05); border-bottom: 1px solid rgba(0,0,0,.05); }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    .lead {
+      display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items: stretch;
+      background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 92%, black), color-mix(in srgb, var(--accent) 62%, white));
+      color: #fff; border-radius: 28px; padding: 34px;
+    }
+    .lead p, .lead li { color: rgba(255,255,255,.86); }
+    .field {
+      width: 100%; border: 0; border-radius: 16px; padding: 14px 16px; margin-bottom: 12px;
+    }
+    .footer-cta {
+      text-align: center; padding: 80px 0 110px;
+    }
+    @keyframes rise {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 900px) {
+      .hero, .grid, .split, .lead { grid-template-columns: 1fr; }
+      .hero-media { min-height: 320px; }
+      .nav { gap: 16px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav">
+      <a class="brand" href="#">
+        
+        <span>The Flooring Group</span>
+      </a>
+      <a class="btn" href="https://www.theflooringgroup.com.au">Book a Call</a>
+    </nav>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Built from live brand research</p>
+        <h1>The Flooring Group</h1>
+        <p></p>
+        <a class="btn" href="https://www.theflooringgroup.com.au">Get Started</a>
+      </div>
+      <div class="hero-media">
+        
+      </div>
+    </section>
+  </header>
+  
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">What your buyers are feeling</p>
+        <h2>The problem is not a lack of options. It is a lack of trust in who will actually deliver.</h2>
+        <p></p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Pain points we pulled from the market message</p>
+        <ul></ul>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">The solution</p>
+      <h2>The Flooring Group gives buyers a clearer path from enquiry to outcome.</h2>
+      <div class="grid">
+        <article class="card"><h3>Offer</h3><p></p></article>
+        <article class="card"><h3>Authority</h3><p>Proof, credentials, and experience pulled from the live site and public presence.</p></article>
+        <article class="card"><h3>Pricing Path</h3><p>Book a consultation to get a tailored quote.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Social proof</p>
+      <h2>Real language, real proof, real confidence.</h2>
+      <div class="grid"><article class="card quote"><p>Testimonials from the live site can be dropped in here once confirmed.</p><span>Placeholder</span></article></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="lead">
+        <div>
+          <p class="eyebrow" style="color:#fff;">Lead magnet</p>
+          <h2>Not ready to buy yet? Start with a practical guide.</h2>
+          <p>A low-friction lead magnet aligned to the prospect's current offer and objections, built to capture warm leads before they bounce.</p>
+        </div>
+        <form>
+          <input class="field" type="text" placeholder="First name">
+          <input class="field" type="email" placeholder="Email address">
+          <button class="btn" type="button" style="width:100%; background:#fff; color:var(--primary);">Send Me The Guide</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap split">
+      <div class="card">
+        <p class="eyebrow">About</p>
+        <h2>Why buyers trust The Flooring Group</h2>
+        <p></p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Next step</p>
+        <h2>Make the action obvious and low-friction.</h2>
+        <p>Point this section to the booking or application flow already used on the main site.</p>
+        <a class="btn" href="https://www.theflooringgroup.com.au">Book Now</a>
+      </div>
+    </div>
+  </section>
+  <footer class="wrap footer-cta">
+    <p class="eyebrow">Final CTA</p>
+    <h2>Turn warm traffic into booked calls for The Flooring Group.</h2>
+    <a class="btn" href="https://www.theflooringgroup.com.au">Start the Conversation</a>
+  </footer>
+</body>
+</html>
